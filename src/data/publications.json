@@ -1,5 +1,43 @@
 [
   {
+    "id": "affine-image",
+    "enabled": true,
+    "title": "Affine-Image Propagation for Tight and Scalable Neural Network Verification",
+    "authors": [
+      {
+        "name": "Hong-Ming Chiu",
+        "url": "http://hong-ming.github.io",
+        "bold": true
+      },
+      {
+        "name": "Haoyu Li",
+        "url": "https://haoyuli02.github.io"
+      },
+      {
+        "name": "Huan Zhang",
+        "url": "https://www.huan-zhang.com"
+      },
+      {
+        "name": "Richard Y. Zhang",
+        "url": "https://ryz.ece.illinois.edu"
+      }
+    ],
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://arxiv.org/pdf/2611.26978"
+      },
+      {
+        "label": "Code",
+        "url": "https://github.com/Verified-Intelligence/Affine-Image-SDP-CROWN"
+      }
+    ],
+    "venue": {
+      "name": "NeurIPS 2026",
+      "location": "in Sydney, Australia"
+    }
+  },
+  {
     "id": "sdp-crown",
     "enabled": true,
     "title": "SDP-CROWN: Efficient Bound Propagation for Neural Network Verification with Tightness of Semidefinite Programming",
