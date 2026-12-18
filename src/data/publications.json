@@ -1,5 +1,39 @@
 [
   {
+    "id": "sdp-crown-general",
+    "enabled": true,
+    "title": "Semidefinite Bound Propagation for Neural Network Verification with General Activations",
+    "authors": [
+      {
+        "name": "Hong-Ming Chiu",
+        "url": "http://hong-ming.github.io",
+        "bold": true
+      },
+      {
+        "name": "Haoyu Li",
+        "url": "https://haoyuli02.github.io"
+      },
+      {
+        "name": "Huan Zhang",
+        "url": "https://www.huan-zhang.com"
+      },
+      {
+        "name": "Richard Y. Zhang",
+        "url": "https://ryz.ece.illinois.edu"
+      }
+    ],
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://openreview.net/forum?id=3ObHj7a5Re"
+      }
+    ],
+    "venue": {
+      "name": "ICLR 2027",
+      "location": "in San Francisco, CA"
+    }
+  },
+  {
     "id": "affine-image",
     "enabled": true,
     "title": "Affine-Image Propagation for Tight and Scalable Neural Network Verification",
